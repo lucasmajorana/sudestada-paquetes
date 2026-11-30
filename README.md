@@ -10,3 +10,10 @@ El server los manda solos a los jugadores; no hace falta descargarlos a mano.
 
 En verano no hay paquete: se usan los colores de siempre.
 Se generan con `herramientas/generar_paquetes.py` del repo del mod.
+
+## Mods para los jugadores (`mods/`)
+Van en `%appdata%\.minecraft\mods` (perfil fabric-loader-26.3). `mods-sudestada.zip` trae los dos.
+
+- `fabric-api-0.167.0+26.3.jar` — Fabric API, licencia Apache-2.0. https://github.com/FabricMC/fabric
+- `BCRefabricated-26.10.15mc26.3.jar` — BuildCraft Refabricated (port no oficial de BuildCraft, por fromdisposition),
+  licencia MPL-2.0. Código fuente: https://github.com/fromdisposition/BuildCraftRefabricated
