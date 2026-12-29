@@ -19,4 +19,4 @@ Van en `%appdata%\.minecraft\mods` (perfil fabric-loader-26.3). `mods-sudestada.
   licencia MPL-2.0. Código fuente: https://github.com/fromdisposition/BuildCraftRefabricated
 - `jei-26.3-fabric-31.24.0.132.jar` — Just Enough Items (visor de recetas, opcional), por mezz, licencia MIT. https://github.com/mezz/JustEnoughItems
 - `mezz_config-26.3-fabric-0.7.1.jar` — MezzConfig, librería que necesita JEI.
-- `barcos-sudestada-0.2.0.jar` — Sudestada: Barcos (lanchón a vela y petrolero), mod propio del server, por Lucas Majorani.
+- `barcos-sudestada-0.3.0.jar` — Sudestada: Barcos (lanchón a vela, lancha rápida y petrolero), mod propio del server, por Lucas Majorani.
