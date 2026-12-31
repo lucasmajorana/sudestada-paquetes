@@ -19,7 +19,7 @@ Van en `%appdata%\.minecraft\mods` (perfil fabric-loader-26.3). `mods-sudestada.
   licencia MPL-2.0. Código fuente: https://github.com/fromdisposition/BuildCraftRefabricated
 - `jei-26.3-fabric-31.24.0.132.jar` — Just Enough Items (visor de recetas, opcional), por mezz, licencia MIT. https://github.com/mezz/JustEnoughItems
 - `mezz_config-26.3-fabric-0.7.1.jar` — MezzConfig, librería que necesita JEI.
-- `barcos-sudestada-0.4.0.jar` — Sudestada: Barcos y señales (lanchón a vela, lancha rápida, petrolero y marcas con la rueda del mouse), mod propio del server, por Lucas Majorani.
+- `barcos-sudestada-0.5.0.jar` — Sudestada: Barcos y señales (lanchón a vela, lancha rápida, petrolero, marcas con la rueda del mouse y fragmentos de fluido apilables), mod propio del server, por Lucas Majorani.
 - `create-fly-26.3-6.0.9-3.jar` — Create Fly (port no oficial de Create, por ZurrTum), licencia CC0-1.0. https://github.com/ZurrTum/Create-Fly
 - `create_connected-1.3.4.1+fly-mc26.3.jar` — Create: Connected (port no oficial, por chaevsfe; original de hlysine), licencia AGPL-3.0-or-later.
   Código fuente: https://github.com/chaevsfe/create_connected
